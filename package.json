@@ -3,7 +3,14 @@
   "version": "0.1.0",
   "description": "Web search and page extraction tools for Pi.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/narkaTee/pi-web-tools.git"
+  },
   "type": "module",
+  "files": [
+    "src/"
+  ],
   "keywords": [
     "pi-package"
   ],
