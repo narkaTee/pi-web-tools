@@ -1,0 +1,42 @@
+{
+  "name": "@narkatee/pi-web-tools",
+  "version": "0.1.0",
+  "description": "Web search and page extraction tools for Pi.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --import tsx --test-reporter=dot --test 'tests/**/*.test.ts'",
+    "check:biome": "biome check --write --error-on-warnings src tests",
+    "check:types": "tsc --noEmit",
+    "check": "npm run check:biome && npm run check:types"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "jsdom": "^28.1.0",
+    "turndown": "^7.2.2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@types/jsdom": "^27.0.0",
+    "@types/node": "^24.0.0",
+    "@types/turndown": "^5.0.6",
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
